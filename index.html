@@ -28,13 +28,13 @@
 <body>
 <main>
   <h1>Política de privacidad y tratamiento de datos personales</h1>
-  <p class="meta">Cuadre POS · Vigente desde el 6 de diciembre de 2026 · Última actualización: 10 de diciembre de 2026</p>
+  <p class="meta">Cuadre POS · Vigente desde el 6 de diciembre de 2026 · Última actualización: 13 de diciembre de 2026</p>
 
   <div class="resumen">
     <p><b>En pocas palabras:</b> Cuadre POS guarda la información de tu negocio <b>en tu propio computador</b>. Nosotros
       no la recibimos, no la vendemos y no la usamos para publicidad. Solo sale de tu equipo cuando tú activas un servicio
-      que lo necesita (por ejemplo, la facturación electrónica ante la DIAN), y en esos casos te explicamos aquí qué se
-      envía, a quién y para qué.</p>
+      que lo necesita (por ejemplo, la facturación electrónica ante la DIAN o la copia en la nube del plan Premium), y en
+      esos casos te explicamos aquí qué se envía, a quién y para qué.</p>
   </div>
 
   <nav>
@@ -99,6 +99,9 @@
     cuando la ley lo exige y debe atender sus consultas y reclamos.</p>
   <p>El CMR funciona en el equipo del negocio: <b>nosotros no tenemos acceso a esa información</b> y no actuamos como
     responsables ni como encargados de ella.</p>
+  <p>La única excepción es el <b>plan Premium</b> (sección 5.5): si el negocio lo contrata, guardamos una copia cifrada de su
+    información en nuestro servidor para mostrarle su panel. En ese caso actuamos como <b>Encargado del tratamiento</b>:
+    solo guardamos la copia y la mostramos al gerente del negocio, siguiendo sus instrucciones, y no la usamos para nada más.</p>
 
   <h2 id="salidas">5. Cuándo salen datos de tu equipo</h2>
   <p>Por defecto, el CMR no envía tu información a ninguna parte. Solo sale cuando activas alguna de estas funciones:</p>
@@ -122,8 +125,21 @@
     de fallos según su propia <a href="https://privacy.microsoft.com/es-es/privacystatement" rel="noopener">declaración de
     privacidad</a>. Nosotros solo recibimos de Microsoft estadísticas generales, sin datos de tu negocio.</p>
 
-  <p>El CMR <b>no tiene hoy ningún servicio en la nube</b>: no guardamos copias de tu información en servidores nuestros.
-    Si en el futuro ofrecemos uno, será opcional y actualizaremos esta política antes de activarlo.</p>
+  <h3>5.5 Copia en la nube y panel (solo plan Premium)</h3>
+  <p>Es <b>opcional</b> y solo funciona si contratas el plan Premium y quien te instaló el CMR lo configura. Sirve para ver
+    tu negocio desde el celular o desde otro computador.</p>
+  <ul>
+    <li><b>Qué se envía:</b> cada 10 minutos, una copia completa de la base de datos del CMR (sección 3), comprimida. Incluye
+      los datos de tus clientes y proveedores. No incluye el certificado de firma digital de la DIAN ni su contraseña.</li>
+    <li><b>Cómo viaja y cómo se guarda:</b> por una conexión cifrada (HTTPS). En el servidor se guarda <b>cifrada</b>
+      (AES-256) con una llave distinta para cada negocio. La copia sin cifrar no se escribe en el disco del servidor: solo
+      se abre en memoria para mostrar el panel.</li>
+    <li><b>Dónde está:</b> en un servidor virtual que alquilamos a Hostinger, ubicado en los <b>Estados Unidos</b>, país que
+      la Superintendencia de Industria y Comercio considera con un nivel adecuado de protección de datos.</li>
+    <li><b>Quién la ve:</b> solo los usuarios <b>gerente</b> de tu negocio, con su usuario y contraseña, en un panel de
+      <b>solo lectura</b> (ventas, ganancia, gastos, cartera e inventario). Nosotros no la consultamos salvo que tú nos lo
+      pidas para darte soporte.</li>
+  </ul>
 
   <h2 id="nuestros">6. Datos que tratamos nosotros como responsables</h2>
   <p>Cuando compras una licencia o pides soporte, tratamos los datos de tu negocio como cliente nuestro: nombre o razón
@@ -151,7 +167,9 @@
     <li>Después de varios intentos fallidos de ingreso, el equipo desde el que se intenta queda bloqueado por un tiempo.</li>
     <li>Cada usuario tiene un rol (gerente o cajero) que limita lo que puede ver y hacer: por ejemplo, el cajero no ve
       costos, ganancias ni reportes. La cuenta de soporte del proveedor no se entrega al negocio.</li>
-    <li>El acceso desde otros equipos solo se permite dentro de la red local del negocio, nunca desde internet.</li>
+    <li>El acceso desde otros equipos solo se permite dentro de la red local del negocio, nunca desde internet. La única
+      excepción es el panel del plan Premium (sección 5.5), que es de solo lectura, va por HTTPS y pide usuario gerente.</li>
+    <li>Las copias del plan Premium se guardan cifradas en el servidor, con una llave distinta para cada negocio.</li>
   </ul>
   <p>La seguridad del computador donde está instalado el CMR (su clave de Windows, el antivirus, quién tiene acceso
     físico y las copias de respaldo) depende del negocio. Recomendamos usar contraseñas largas y guardar una copia de
@@ -162,6 +180,8 @@
     <li><b>En tu equipo:</b> mientras tú lo decidas. Desinstalar el CMR no borra la carpeta de datos, para que no pierdas tu
       información por error; puedes borrarla tú cuando quieras. Ten en cuenta que la ley tributaria puede obligar a tu
       negocio a conservar facturas y registros contables por varios años.</li>
+    <li><b>Copias del plan Premium (sección 5.5):</b> la última copia y una por día de los últimos 30 días. Las más viejas se
+      borran solas. Si terminas el plan Premium, borramos tus copias del servidor en un plazo máximo de 30 días.</li>
     <li><b>Datos de nuestros clientes:</b> mientras dure la relación comercial y después, por el tiempo que exijan las normas
       contables y tributarias.</li>
   </ul>
